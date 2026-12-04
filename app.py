@@ -199,22 +199,28 @@ SECCIONES = [
 # 3. INTERFAZ DEL FORMULARIO DINÁMICO
 # ==============================================================================
 st.title("📋 Recolección de Datos para el Informe Trimestral de la Comisión de Atención")
-st.markdown(
-    "Seleccione su institución para desplegar únicamente los indicadores y evidencias correspondientes."
-    "Estimado/a enlace o responsable de la captura:
 
-Este formulario tiene como propósito recolectar la información estadística y las evidencias  correspondiente a las acciones institucionales realizadas en materia de atención a la violencia. Los datos aquí vertidos son fundamentales para la integración del Informe Trimestral de Acciones de la Comisión de Atención del Subsistema de Acción del Sistema Estatal para Prevenir, Atender, Sancionar y Erradicar la Violencia contra las mujeres del Estado de Hidalgo.
+with st.expander("📌 Instrucciones y contacto antes de comenzar (haga clic para leer)", expanded=True):
+    st.markdown(
+        """
+        **Estimado/a enlace o responsable de la captura:**
 
-Para garantizar la correcta captura y procesamiento de la información, le solicitamos leer detenidamente las siguientes instrucciones antes de comenzar:  
+        Este formulario tiene como propósito recolectar la información estadística y las evidencias correspondientes a las acciones institucionales realizadas en materia de atención a la violencia. Los datos aquí vertidos son fundamentales para la integración del **Informe Trimestral de Acciones de la Comisión de Atención del Subsistema de Acción del Sistema Estatal para Prevenir, Atender, Sancionar y Erradicar la Violencia contra las Mujeres del Estado de Hidalgo**.
 
-La información que ingrese debe corresponder únicamente a las acciones realizadas durante el 2026. 
-Le sugerimos recopilar previamente las evidencias de acuerdo a los bloques solicitados, para que el llenado del formulario sea continuo y no pierda su progreso. 
-Los campos de este formulario requieren respuestas numéricas (sólo números).
-El formulario no le permitirá avanzar si no ha colocado una respuesta. 
-Asegúrese de no duplicar la información (por ejemplo, verifique que las mujeres contabilizadas como "atendidas por primera vez" no se sumen erróneamente en "atendidas en seguimiento" a menos que el procedimiento de su institución así lo requiera). 
-Una vez que haya completado todos los campos obligatorios, asegúrese de hacer clic en el botón "Enviar" al final de la página. Recibirá un correo de confirmación con una copia de sus respuestas. 
-Si tiene alguna duda sobre cómo clasificar un dato o sobre el funcionamiento de este formulario, por favor comuníquese con Lic. Liliana Leticia Vital Escalante al correo  spcoordinacionvg@gmail.com o al teléfono 771-719-4046, extensión 108, antes de enviar su información."
-)
+        Para garantizar la correcta captura y procesamiento de la información, le solicitamos leer detenidamente las siguientes instrucciones antes de comenzar:
+
+        * La información que ingrese debe corresponder únicamente a las acciones realizadas durante el **2026**.
+        * Le sugerimos recopilar previamente las evidencias de acuerdo con los bloques solicitados, para que el llenado del formulario sea continuo y no pierda su progreso.
+        * Los campos numéricos requieren respuestas enteras (**solo números**).
+        * El formulario no le permitirá avanzar si no ha completado los campos obligatorios.
+        * Asegúrese de **no duplicar la información** (verifique que las mujeres contabilizadas como *"atendidas por primera vez"* no se sumen erróneamente en *"atendidas en seguimiento"*, a menos que el procedimiento de su institución así lo requiera).
+        * Una vez completados todos los campos obligatorios, haga clic en el botón **✅ Enviar Reporte** al final de la página.
+
+        **Contacto y soporte:** Si tiene alguna duda sobre cómo clasificar un dato o sobre el funcionamiento de este formulario, comuníquese con **Lic. Liliana Leticia Vital Escalante** al correo `spcoordinacionvg@gmail.com` o al teléfono **771-719-4046, ext. 108**, antes de enviar su información.
+        """
+    )
+
+st.markdown("**Seleccione su institución para desplegar únicamente los indicadores y evidencias correspondientes:**")
 
 try:
     hoja, drive_service = conectar_servicios()
