@@ -24,6 +24,7 @@ SCOPES = [
 ]
 
 
+import json
 import os
 
 @st.cache_resource
@@ -32,9 +33,8 @@ def obtener_credenciales():
         return Credentials.from_service_account_file(
             "credenciales.json", scopes=SCOPES
         )
-    return Credentials.from_service_account_info(
-        st.secrets["gcp_service_account"], scopes=SCOPES
-    )
+    info = json.loads(st.secrets["gcp_json_completo"])
+    return Credentials.from_service_account_info(info, scopes=SCOPES)
 
 
 @st.cache_resource
