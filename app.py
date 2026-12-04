@@ -79,7 +79,7 @@ HEADERS = [
     "Número de mujeres atendidas dentro de las Mesas de Acercamiento de la Paz y El Bienestar realizadas con énfasis en violencia contra las mujeres.",
     "Municipios donde se realizaron las Mesas de Acercamiento de la Paz y El Bienestar realizadas con énfasis en violencia contra las mujeres.",
     "Número de personas adscritas a la institución.",
-    "Número de personas adscritas a la institución capacitadas en prevención y atención de la violencia.",
+    "Número de personas adscritas a la institución capacitadas en prevención y atención de la violencia durante el mes a reportar.",
     "Describir el perfil académico y profesional del personal capacitado.",
     "Municipios donde opera el personal capacitado.",
     "Evidencias sobre capacitación del personal. (PDF o Imagen)",
@@ -121,7 +121,7 @@ HEADERS = [
     "Número de presuntos responsables de violencia familiar puestos a disposición de las autoridades.",
     "Número de recorridos de seguridad y vigilancia realizados.",
     "Número de mujeres canalizadas a otras instancias de apoyo.",
-    "Número de medidas de protección solicitadas",
+    "Número de medidas de protección solicitadas.",
     "Número de medidas de protección emitidas (o ejecutadas).",
 ]
 
