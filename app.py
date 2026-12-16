@@ -211,7 +211,7 @@ with st.expander("📌 Instrucciones y contacto antes de comenzar (haga clic par
 
         Para garantizar la correcta captura y procesamiento de la información, le solicitamos leer detenidamente las siguientes instrucciones antes de comenzar:
 
-        * La información que ingrese debe corresponder únicamente a las acciones realizadas durante el **2026**.
+        * La información que ingrese debe corresponder únicamente a las acciones realizadas.
         * Le sugerimos recopilar previamente las evidencias de acuerdo con los bloques solicitados, para que el llenado del formulario sea continuo y no pierda su progreso.
         * Los campos numéricos requieren respuestas enteras (**solo números**).
         * El formulario no le permitirá avanzar si no ha completado los campos obligatorios.
