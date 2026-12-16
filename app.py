@@ -154,6 +154,8 @@ MESES = [
     "Enero 2026", "Febrero 2026", "Marzo 2026", "Abril 2026",
     "Mayo 2026", "Junio 2026", "Julio 2026", "Agosto 2026",
     "Septiembre 2026", "Octubre 2026", "Noviembre 2026", "Diciembre 2026",
+    "Enero 2027", "Febrero 2027", "Marzo 2027", "Abril 2027",
+    "Mayo 2027", "Junio 2027",
 ]
 
 MATRIZ_INSTITUCIONES = {
